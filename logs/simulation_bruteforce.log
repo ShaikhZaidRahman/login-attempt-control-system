@@ -1,0 +1,64 @@
+=== single-account brute force ===
+SCENARIO 1: brute-force loop against 'alice' from 203.0.113.9 (40 guesses, 1/min)
+  t=17:20:00 guess#01 -> invalid_credentials retry_after=   1.0s remaining=4
+  t=17:21:00 guess#02 -> invalid_credentials retry_after=   2.0s remaining=3
+  t=17:22:00 guess#03 -> invalid_credentials retry_after=   4.0s remaining=2
+  t=17:23:00 guess#04 -> invalid_credentials retry_after=   8.0s remaining=1
+  t=17:24:00 guess#05 -> locked              retry_after= 900.0s remaining=None
+  t=17:25:00 guess#06 -> locked              retry_after= 840.0s remaining=None
+  t=17:26:00 guess#07 -> locked              retry_after= 780.0s remaining=None
+  t=17:27:00 guess#08 -> locked              retry_after= 720.0s remaining=None
+  t=17:28:00 guess#09 -> locked              retry_after= 660.0s remaining=None
+  t=17:29:00 guess#10 -> locked              retry_after= 600.0s remaining=None
+  t=17:30:00 guess#11 -> locked              retry_after= 540.0s remaining=None
+  t=17:31:00 guess#12 -> locked              retry_after= 480.0s remaining=None
+  t=17:32:00 guess#13 -> locked              retry_after= 420.0s remaining=None
+  t=17:33:00 guess#14 -> locked              retry_after= 360.0s remaining=None
+  t=17:34:00 guess#15 -> locked              retry_after= 300.0s remaining=None
+  t=17:35:00 guess#16 -> locked              retry_after= 240.0s remaining=None
+  t=17:36:00 guess#17 -> locked              retry_after= 180.0s remaining=None
+  t=17:37:00 guess#18 -> locked              retry_after= 120.0s remaining=None
+  t=17:38:00 guess#19 -> locked              retry_after=  60.0s remaining=None
+  t=17:39:00 guess#20 -> invalid_credentials retry_after=   1.0s remaining=4
+  t=17:40:00 guess#21 -> invalid_credentials retry_after=   2.0s remaining=3
+  t=17:41:00 guess#22 -> invalid_credentials retry_after=   4.0s remaining=2
+  t=17:42:00 guess#23 -> invalid_credentials retry_after=   8.0s remaining=1
+  t=17:43:00 guess#24 -> locked              retry_after=1800.0s remaining=None
+  t=17:44:00 guess#25 -> locked              retry_after=1740.0s remaining=None
+  t=17:45:00 guess#26 -> locked              retry_after=1680.0s remaining=None
+  t=17:46:00 guess#27 -> locked              retry_after=1620.0s remaining=None
+  t=17:47:00 guess#28 -> locked              retry_after=1560.0s remaining=None
+  t=17:48:00 guess#29 -> locked              retry_after=1500.0s remaining=None
+  t=17:49:00 guess#30 -> locked              retry_after=1440.0s remaining=None
+  t=17:50:00 guess#31 -> locked              retry_after=1380.0s remaining=None
+  t=17:51:00 guess#32 -> locked              retry_after=1320.0s remaining=None
+  t=17:52:00 guess#33 -> locked              retry_after=1260.0s remaining=None
+  t=17:53:00 guess#34 -> locked              retry_after=1200.0s remaining=None
+  t=17:54:00 guess#35 -> locked              retry_after=1140.0s remaining=None
+  t=17:55:00 guess#36 -> locked              retry_after=1080.0s remaining=None
+  t=17:56:00 guess#37 -> locked              retry_after=1020.0s remaining=None
+  t=17:57:00 guess#38 -> locked              retry_after= 960.0s remaining=None
+  t=17:58:00 guess#39 -> locked              retry_after= 900.0s remaining=None
+  t=17:59:00 guess#40 -> locked              retry_after= 840.0s remaining=None
+  [PASS] authenticator reached only 5x until first lockout expired (10 total reaches over 40 guesses)
+  [PASS] account locked after exactly 5 consecutive failures
+  [PASS] first lockout lasted 900 s (15 min)
+  [PASS] repeat lockout escalated to 1800 s
+SCENARIO 2: correct password supplied while locked must still be refused
+  [PASS] locked account rejects correct password from a different IP
+  [PASS] authenticator was never invoked during lockout
+SCENARIO 3: lockout expires after 15 minutes
+  [PASS] legitimate login succeeds once lockout has expired
+  audit events: {'LOGIN_FAILURE': 15, 'ACCOUNT_LOCKED': 3, 'ATTEMPT_BLOCKED': 31, 'ADMIN_UNLOCK': 1, 'LOGIN_SUCCESS': 1}
+
+=== spraying / distributed ===
+SCENARIO 4: password spraying - one IP tries 'Summer2026!' on 60 accounts
+  [PASS] IP locked after 20 failures although no single account hit 5
+  [PASS] lock-triggering attempt and the remaining 40 spray attempts refused
+  [PASS] innocent users from other IPs are unaffected
+SCENARIO 5: distributed attack - 12 IPs rotate guesses against 'bob'
+  [PASS] account lock triggers despite IP rotation
+  [PASS] rotating IPs triggered no extra IP lock (only the earlier spray IP is locked)
+  [PASS] an attacker who ignores the delay is throttled, not counted
+
+RESULT: 13/13 checks passed

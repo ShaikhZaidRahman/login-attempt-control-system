@@ -1,0 +1,11 @@
+Audit events: 504
+  ACCOUNT_LOCKED    4
+  ATTEMPT_BLOCKED   36
+  LOGIN_FAILURE     111
+  LOGIN_SUCCESS     353
+
+Lockouts:
+  2026-08-01T09:02:28+00:00 ACCOUNT_LOCKED user=target007 ip=198.51.100.77 duration=900.0s strike=1
+  2026-08-01T09:47:29+00:00 ACCOUNT_LOCKED user=target007 ip=198.51.100.77 duration=1800.0s strike=2
+  2026-08-01T10:32:30+00:00 ACCOUNT_LOCKED user=target007 ip=198.51.100.77 duration=3600.0s strike=3
+  2026-08-01T12:02:32+00:00 ACCOUNT_LOCKED user=target007 ip=198.51.100.77 duration=7200.0s strike=4

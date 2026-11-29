@@ -1,0 +1,14 @@
+Events replayed                        : 500
+Attempts allowed through to auth check : 464
+Attempts blocked before authenticator  : 36
+  of which were originally SUCCESSES   : 0  (false positives)
+Attack failures in dataset             : 56
+Attack failures reaching authenticator : 20
+Attack guesses neutralised             : 64.3%
+Outcome counts                         : {'invalid_credentials': 107, 'locked': 40, 'success': 353}
+
+Lockout timeline:
+  2026-08-01T09:02:28+00:00  ACCOUNT_LOCKED user=target007  ip=198.51.100.77   duration=900s strike=1
+  2026-08-01T09:47:29+00:00  ACCOUNT_LOCKED user=target007  ip=198.51.100.77   duration=1800s strike=2
+  2026-08-01T10:32:30+00:00  ACCOUNT_LOCKED user=target007  ip=198.51.100.77   duration=3600s strike=3
+  2026-08-01T12:02:32+00:00  ACCOUNT_LOCKED user=target007  ip=198.51.100.77   duration=7200s strike=4

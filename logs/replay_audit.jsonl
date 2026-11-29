@@ -1,0 +1,504 @@
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00001","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T09:00:00+00:00","username":"target007"}
+{"detail":{"consecutive_failures":2,"event_id":"AUTH-00002","ip_failures":2,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T09:00:37+00:00","username":"target007"}
+{"detail":{"consecutive_failures":3,"event_id":"AUTH-00003","ip_failures":3,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T09:01:14+00:00","username":"target007"}
+{"detail":{"consecutive_failures":4,"event_id":"AUTH-00004","ip_failures":4,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T09:01:51+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00005","failures":5,"lockout_seconds":900.0,"strike":1,"user_agent":"Chrome"},"event":"ACCOUNT_LOCKED","ip":"198.51.100.77","severity":"ALERT","timestamp":"2026-08-01T09:02:28+00:00","username":"target007"}
+{"detail":{"consecutive_failures":0,"event_id":"AUTH-00005","ip_failures":5,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T09:02:28+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00006","reasons":["account"],"retry_after":863.0,"user_agent":"Firefox"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T09:03:05+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00007","reasons":["account"],"retry_after":826.0,"user_agent":"Chrome"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T09:03:42+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00008","reasons":["account"],"retry_after":789.0,"user_agent":"Mobile App"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T09:04:19+00:00","username":"target007"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00009","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.181","severity":"INFO","timestamp":"2026-08-01T09:04:56+00:00","username":"user032"}
+{"detail":{"event_id":"AUTH-00010","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.110","severity":"INFO","timestamp":"2026-08-01T09:05:33+00:00","username":"user031"}
+{"detail":{"event_id":"AUTH-00011","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.102","severity":"INFO","timestamp":"2026-08-01T09:06:10+00:00","username":"user014"}
+{"detail":{"event_id":"AUTH-00012","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.229","severity":"INFO","timestamp":"2026-08-01T09:06:47+00:00","username":"user024"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00013","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.197","severity":"INFO","timestamp":"2026-08-01T09:07:24+00:00","username":"user035"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00014","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.82","severity":"INFO","timestamp":"2026-08-01T09:08:01+00:00","username":"user023"}
+{"detail":{"event_id":"AUTH-00015","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.75","severity":"INFO","timestamp":"2026-08-01T09:08:38+00:00","username":"user036"}
+{"detail":{"event_id":"AUTH-00016","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.193","severity":"INFO","timestamp":"2026-08-01T09:09:15+00:00","username":"user001"}
+{"detail":{"event_id":"AUTH-00017","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.200","severity":"INFO","timestamp":"2026-08-01T09:09:52+00:00","username":"user007"}
+{"detail":{"event_id":"AUTH-00018","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.121","severity":"INFO","timestamp":"2026-08-01T09:10:29+00:00","username":"user014"}
+{"detail":{"event_id":"AUTH-00019","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.182","severity":"INFO","timestamp":"2026-08-01T09:11:06+00:00","username":"user027"}
+{"detail":{"event_id":"AUTH-00020","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.87","severity":"INFO","timestamp":"2026-08-01T09:11:43+00:00","username":"user016"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00021","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.207","severity":"INFO","timestamp":"2026-08-01T09:12:20+00:00","username":"user024"}
+{"detail":{"event_id":"AUTH-00022","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.84","severity":"INFO","timestamp":"2026-08-01T09:12:57+00:00","username":"user007"}
+{"detail":{"consecutive_failures":2,"event_id":"AUTH-00023","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.41","severity":"INFO","timestamp":"2026-08-01T09:13:34+00:00","username":"user035"}
+{"detail":{"event_id":"AUTH-00024","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.144","severity":"INFO","timestamp":"2026-08-01T09:14:11+00:00","username":"user032"}
+{"detail":{"event_id":"AUTH-00025","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.175","severity":"INFO","timestamp":"2026-08-01T09:14:48+00:00","username":"user006"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00026","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.120","severity":"INFO","timestamp":"2026-08-01T09:15:25+00:00","username":"user021"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00027","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.17","severity":"INFO","timestamp":"2026-08-01T09:16:02+00:00","username":"user039"}
+{"detail":{"event_id":"AUTH-00028","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.66","severity":"INFO","timestamp":"2026-08-01T09:16:39+00:00","username":"user031"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00029","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.64","severity":"INFO","timestamp":"2026-08-01T09:17:16+00:00","username":"user006"}
+{"detail":{"event_id":"AUTH-00030","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.203","severity":"INFO","timestamp":"2026-08-01T09:17:53+00:00","username":"user025"}
+{"detail":{"consecutive_failures":2,"event_id":"AUTH-00031","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.117","severity":"INFO","timestamp":"2026-08-01T09:18:30+00:00","username":"user023"}
+{"detail":{"event_id":"AUTH-00032","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.67","severity":"INFO","timestamp":"2026-08-01T09:19:07+00:00","username":"user002"}
+{"detail":{"event_id":"AUTH-00033","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.163","severity":"INFO","timestamp":"2026-08-01T09:19:44+00:00","username":"user030"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00034","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.125","severity":"INFO","timestamp":"2026-08-01T09:20:21+00:00","username":"user016"}
+{"detail":{"event_id":"AUTH-00035","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.235","severity":"INFO","timestamp":"2026-08-01T09:20:58+00:00","username":"user024"}
+{"detail":{"event_id":"AUTH-00036","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.18","severity":"INFO","timestamp":"2026-08-01T09:21:35+00:00","username":"user013"}
+{"detail":{"event_id":"AUTH-00037","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.198","severity":"INFO","timestamp":"2026-08-01T09:22:12+00:00","username":"user036"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00038","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.133","severity":"INFO","timestamp":"2026-08-01T09:22:49+00:00","username":"user041"}
+{"detail":{"event_id":"AUTH-00039","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.42","severity":"INFO","timestamp":"2026-08-01T09:23:26+00:00","username":"user026"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00040","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.138","severity":"INFO","timestamp":"2026-08-01T09:24:03+00:00","username":"user044"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00041","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.67","severity":"INFO","timestamp":"2026-08-01T09:24:40+00:00","username":"user043"}
+{"detail":{"event_id":"AUTH-00042","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.79","severity":"INFO","timestamp":"2026-08-01T09:25:17+00:00","username":"user044"}
+{"detail":{"event_id":"AUTH-00043","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.212","severity":"INFO","timestamp":"2026-08-01T09:25:54+00:00","username":"user035"}
+{"detail":{"event_id":"AUTH-00044","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.161","severity":"INFO","timestamp":"2026-08-01T09:26:31+00:00","username":"user033"}
+{"detail":{"event_id":"AUTH-00045","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.23","severity":"INFO","timestamp":"2026-08-01T09:27:08+00:00","username":"user028"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00046","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.30","severity":"INFO","timestamp":"2026-08-01T09:27:45+00:00","username":"user004"}
+{"detail":{"event_id":"AUTH-00047","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.49","severity":"INFO","timestamp":"2026-08-01T09:28:22+00:00","username":"user043"}
+{"detail":{"event_id":"AUTH-00048","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.25","severity":"INFO","timestamp":"2026-08-01T09:28:59+00:00","username":"user025"}
+{"detail":{"event_id":"AUTH-00049","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.88","severity":"INFO","timestamp":"2026-08-01T09:29:36+00:00","username":"user043"}
+{"detail":{"event_id":"AUTH-00050","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.197","severity":"INFO","timestamp":"2026-08-01T09:30:13+00:00","username":"user039"}
+{"detail":{"event_id":"AUTH-00051","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.143","severity":"INFO","timestamp":"2026-08-01T09:30:50+00:00","username":"user045"}
+{"detail":{"event_id":"AUTH-00052","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.17","severity":"INFO","timestamp":"2026-08-01T09:31:27+00:00","username":"user009"}
+{"detail":{"event_id":"AUTH-00053","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.21","severity":"INFO","timestamp":"2026-08-01T09:32:04+00:00","username":"user016"}
+{"detail":{"event_id":"AUTH-00054","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.73","severity":"INFO","timestamp":"2026-08-01T09:32:41+00:00","username":"user008"}
+{"detail":{"event_id":"AUTH-00055","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.201","severity":"INFO","timestamp":"2026-08-01T09:33:18+00:00","username":"user026"}
+{"detail":{"event_id":"AUTH-00056","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.131","severity":"INFO","timestamp":"2026-08-01T09:33:55+00:00","username":"user045"}
+{"detail":{"event_id":"AUTH-00057","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.92","severity":"INFO","timestamp":"2026-08-01T09:34:32+00:00","username":"user019"}
+{"detail":{"event_id":"AUTH-00058","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.96","severity":"INFO","timestamp":"2026-08-01T09:35:09+00:00","username":"user029"}
+{"detail":{"event_id":"AUTH-00059","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.95","severity":"INFO","timestamp":"2026-08-01T09:35:46+00:00","username":"user013"}
+{"detail":{"event_id":"AUTH-00060","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.191","severity":"INFO","timestamp":"2026-08-01T09:36:23+00:00","username":"user037"}
+{"detail":{"event_id":"AUTH-00061","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.98","severity":"INFO","timestamp":"2026-08-01T09:37:00+00:00","username":"user043"}
+{"detail":{"event_id":"AUTH-00062","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.2","severity":"INFO","timestamp":"2026-08-01T09:37:37+00:00","username":"user017"}
+{"detail":{"event_id":"AUTH-00063","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.13","severity":"INFO","timestamp":"2026-08-01T09:38:14+00:00","username":"user038"}
+{"detail":{"event_id":"AUTH-00064","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.105","severity":"INFO","timestamp":"2026-08-01T09:38:51+00:00","username":"user017"}
+{"detail":{"event_id":"AUTH-00065","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.30","severity":"INFO","timestamp":"2026-08-01T09:39:28+00:00","username":"user017"}
+{"detail":{"event_id":"AUTH-00066","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.29","severity":"INFO","timestamp":"2026-08-01T09:40:05+00:00","username":"user012"}
+{"detail":{"event_id":"AUTH-00067","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.18","severity":"INFO","timestamp":"2026-08-01T09:40:42+00:00","username":"user017"}
+{"detail":{"event_id":"AUTH-00068","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.112","severity":"INFO","timestamp":"2026-08-01T09:41:19+00:00","username":"user020"}
+{"detail":{"event_id":"AUTH-00069","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.5","severity":"INFO","timestamp":"2026-08-01T09:41:56+00:00","username":"user027"}
+{"detail":{"event_id":"AUTH-00070","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.207","severity":"INFO","timestamp":"2026-08-01T09:42:33+00:00","username":"user032"}
+{"detail":{"event_id":"AUTH-00071","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.183","severity":"INFO","timestamp":"2026-08-01T09:43:10+00:00","username":"user040"}
+{"detail":{"event_id":"AUTH-00072","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.95","severity":"INFO","timestamp":"2026-08-01T09:43:47+00:00","username":"user043"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00073","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.107","severity":"INFO","timestamp":"2026-08-01T09:44:24+00:00","username":"user016"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00074","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T09:45:01+00:00","username":"target007"}
+{"detail":{"consecutive_failures":2,"event_id":"AUTH-00075","ip_failures":2,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T09:45:38+00:00","username":"target007"}
+{"detail":{"consecutive_failures":3,"event_id":"AUTH-00076","ip_failures":3,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T09:46:15+00:00","username":"target007"}
+{"detail":{"consecutive_failures":4,"event_id":"AUTH-00077","ip_failures":4,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T09:46:52+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00078","failures":5,"lockout_seconds":1800.0,"strike":2,"user_agent":"Firefox"},"event":"ACCOUNT_LOCKED","ip":"198.51.100.77","severity":"ALERT","timestamp":"2026-08-01T09:47:29+00:00","username":"target007"}
+{"detail":{"consecutive_failures":0,"event_id":"AUTH-00078","ip_failures":5,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T09:47:29+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00079","reasons":["account"],"retry_after":1763.0,"user_agent":"Chrome"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T09:48:06+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00080","reasons":["account"],"retry_after":1726.0,"user_agent":"Firefox"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T09:48:43+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00081","reasons":["account"],"retry_after":1689.0,"user_agent":"Firefox"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T09:49:20+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00082","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.126","severity":"INFO","timestamp":"2026-08-01T09:49:57+00:00","username":"user032"}
+{"detail":{"event_id":"AUTH-00083","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.126","severity":"INFO","timestamp":"2026-08-01T09:50:34+00:00","username":"user033"}
+{"detail":{"event_id":"AUTH-00084","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.224","severity":"INFO","timestamp":"2026-08-01T09:51:11+00:00","username":"user026"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00085","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.105","severity":"INFO","timestamp":"2026-08-01T09:51:48+00:00","username":"user043"}
+{"detail":{"event_id":"AUTH-00086","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.87","severity":"INFO","timestamp":"2026-08-01T09:52:25+00:00","username":"user019"}
+{"detail":{"event_id":"AUTH-00087","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.226","severity":"INFO","timestamp":"2026-08-01T09:53:02+00:00","username":"user036"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00088","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.223","severity":"INFO","timestamp":"2026-08-01T09:53:39+00:00","username":"user018"}
+{"detail":{"event_id":"AUTH-00089","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.4","severity":"INFO","timestamp":"2026-08-01T09:54:16+00:00","username":"user032"}
+{"detail":{"event_id":"AUTH-00090","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.142","severity":"INFO","timestamp":"2026-08-01T09:54:53+00:00","username":"user023"}
+{"detail":{"event_id":"AUTH-00091","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.144","severity":"INFO","timestamp":"2026-08-01T09:55:30+00:00","username":"user026"}
+{"detail":{"event_id":"AUTH-00092","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.209","severity":"INFO","timestamp":"2026-08-01T09:56:07+00:00","username":"user030"}
+{"detail":{"event_id":"AUTH-00093","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.89","severity":"INFO","timestamp":"2026-08-01T09:56:44+00:00","username":"user019"}
+{"detail":{"event_id":"AUTH-00094","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.184","severity":"INFO","timestamp":"2026-08-01T09:57:21+00:00","username":"user006"}
+{"detail":{"event_id":"AUTH-00095","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.118","severity":"INFO","timestamp":"2026-08-01T09:57:58+00:00","username":"user017"}
+{"detail":{"event_id":"AUTH-00096","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.110","severity":"INFO","timestamp":"2026-08-01T09:58:35+00:00","username":"user009"}
+{"detail":{"event_id":"AUTH-00097","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.215","severity":"INFO","timestamp":"2026-08-01T09:59:12+00:00","username":"user040"}
+{"detail":{"event_id":"AUTH-00098","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.202","severity":"INFO","timestamp":"2026-08-01T09:59:49+00:00","username":"user007"}
+{"detail":{"event_id":"AUTH-00099","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.215","severity":"INFO","timestamp":"2026-08-01T10:00:26+00:00","username":"user023"}
+{"detail":{"event_id":"AUTH-00100","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.156","severity":"INFO","timestamp":"2026-08-01T10:01:03+00:00","username":"user041"}
+{"detail":{"event_id":"AUTH-00101","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.175","severity":"INFO","timestamp":"2026-08-01T10:01:40+00:00","username":"user021"}
+{"detail":{"event_id":"AUTH-00102","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.61","severity":"INFO","timestamp":"2026-08-01T10:02:17+00:00","username":"user020"}
+{"detail":{"event_id":"AUTH-00103","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.32","severity":"INFO","timestamp":"2026-08-01T10:02:54+00:00","username":"user028"}
+{"detail":{"event_id":"AUTH-00104","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.43","severity":"INFO","timestamp":"2026-08-01T10:03:31+00:00","username":"user010"}
+{"detail":{"event_id":"AUTH-00105","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.16","severity":"INFO","timestamp":"2026-08-01T10:04:08+00:00","username":"user019"}
+{"detail":{"event_id":"AUTH-00106","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.15","severity":"INFO","timestamp":"2026-08-01T10:04:45+00:00","username":"user005"}
+{"detail":{"event_id":"AUTH-00107","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.45","severity":"INFO","timestamp":"2026-08-01T10:05:22+00:00","username":"user038"}
+{"detail":{"event_id":"AUTH-00108","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.147","severity":"INFO","timestamp":"2026-08-01T10:05:59+00:00","username":"user017"}
+{"detail":{"event_id":"AUTH-00109","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.183","severity":"INFO","timestamp":"2026-08-01T10:06:36+00:00","username":"user038"}
+{"detail":{"event_id":"AUTH-00110","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.127","severity":"INFO","timestamp":"2026-08-01T10:07:13+00:00","username":"user002"}
+{"detail":{"event_id":"AUTH-00111","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.82","severity":"INFO","timestamp":"2026-08-01T10:07:50+00:00","username":"user016"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00112","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.41","severity":"INFO","timestamp":"2026-08-01T10:08:27+00:00","username":"user040"}
+{"detail":{"event_id":"AUTH-00113","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.100","severity":"INFO","timestamp":"2026-08-01T10:09:04+00:00","username":"user029"}
+{"detail":{"event_id":"AUTH-00114","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.85","severity":"INFO","timestamp":"2026-08-01T10:09:41+00:00","username":"user043"}
+{"detail":{"event_id":"AUTH-00115","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.115","severity":"INFO","timestamp":"2026-08-01T10:10:18+00:00","username":"user043"}
+{"detail":{"event_id":"AUTH-00116","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.142","severity":"INFO","timestamp":"2026-08-01T10:10:55+00:00","username":"user038"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00117","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.183","severity":"INFO","timestamp":"2026-08-01T10:11:32+00:00","username":"user026"}
+{"detail":{"event_id":"AUTH-00118","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.208","severity":"INFO","timestamp":"2026-08-01T10:12:09+00:00","username":"user041"}
+{"detail":{"event_id":"AUTH-00119","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.174","severity":"INFO","timestamp":"2026-08-01T10:12:46+00:00","username":"user029"}
+{"detail":{"event_id":"AUTH-00120","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.172","severity":"INFO","timestamp":"2026-08-01T10:13:23+00:00","username":"user002"}
+{"detail":{"event_id":"AUTH-00121","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.225","severity":"INFO","timestamp":"2026-08-01T10:14:00+00:00","username":"user012"}
+{"detail":{"event_id":"AUTH-00122","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.235","severity":"INFO","timestamp":"2026-08-01T10:14:37+00:00","username":"user038"}
+{"detail":{"event_id":"AUTH-00123","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.58","severity":"INFO","timestamp":"2026-08-01T10:15:14+00:00","username":"user037"}
+{"detail":{"event_id":"AUTH-00124","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.194","severity":"INFO","timestamp":"2026-08-01T10:15:51+00:00","username":"user019"}
+{"detail":{"event_id":"AUTH-00125","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.227","severity":"INFO","timestamp":"2026-08-01T10:16:28+00:00","username":"user027"}
+{"detail":{"event_id":"AUTH-00126","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.195","severity":"INFO","timestamp":"2026-08-01T10:17:05+00:00","username":"user043"}
+{"detail":{"event_id":"AUTH-00127","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.130","severity":"INFO","timestamp":"2026-08-01T10:17:42+00:00","username":"user017"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00128","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.12","severity":"INFO","timestamp":"2026-08-01T10:18:19+00:00","username":"user044"}
+{"detail":{"event_id":"AUTH-00129","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.13","severity":"INFO","timestamp":"2026-08-01T10:18:56+00:00","username":"user019"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00130","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.238","severity":"INFO","timestamp":"2026-08-01T10:19:33+00:00","username":"user012"}
+{"detail":{"event_id":"AUTH-00131","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.102","severity":"INFO","timestamp":"2026-08-01T10:20:10+00:00","username":"user016"}
+{"detail":{"event_id":"AUTH-00132","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.53","severity":"INFO","timestamp":"2026-08-01T10:20:47+00:00","username":"user021"}
+{"detail":{"event_id":"AUTH-00133","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.27","severity":"INFO","timestamp":"2026-08-01T10:21:24+00:00","username":"user027"}
+{"detail":{"event_id":"AUTH-00134","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.220","severity":"INFO","timestamp":"2026-08-01T10:22:01+00:00","username":"user038"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00135","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.234","severity":"INFO","timestamp":"2026-08-01T10:22:38+00:00","username":"user011"}
+{"detail":{"event_id":"AUTH-00136","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.32","severity":"INFO","timestamp":"2026-08-01T10:23:15+00:00","username":"user027"}
+{"detail":{"event_id":"AUTH-00137","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.237","severity":"INFO","timestamp":"2026-08-01T10:23:52+00:00","username":"user030"}
+{"detail":{"event_id":"AUTH-00138","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.229","severity":"INFO","timestamp":"2026-08-01T10:24:29+00:00","username":"user032"}
+{"detail":{"event_id":"AUTH-00139","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.176","severity":"INFO","timestamp":"2026-08-01T10:25:06+00:00","username":"user038"}
+{"detail":{"event_id":"AUTH-00140","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.139","severity":"INFO","timestamp":"2026-08-01T10:25:43+00:00","username":"user019"}
+{"detail":{"event_id":"AUTH-00141","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.180","severity":"INFO","timestamp":"2026-08-01T10:26:20+00:00","username":"user044"}
+{"detail":{"event_id":"AUTH-00142","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.104","severity":"INFO","timestamp":"2026-08-01T10:26:57+00:00","username":"user002"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00143","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.42","severity":"INFO","timestamp":"2026-08-01T10:27:34+00:00","username":"user018"}
+{"detail":{"event_id":"AUTH-00144","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.40","severity":"INFO","timestamp":"2026-08-01T10:28:11+00:00","username":"user033"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00145","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.162","severity":"INFO","timestamp":"2026-08-01T10:28:48+00:00","username":"user007"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00146","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.190","severity":"INFO","timestamp":"2026-08-01T10:29:25+00:00","username":"user006"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00147","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T10:30:02+00:00","username":"target007"}
+{"detail":{"consecutive_failures":2,"event_id":"AUTH-00148","ip_failures":2,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T10:30:39+00:00","username":"target007"}
+{"detail":{"consecutive_failures":3,"event_id":"AUTH-00149","ip_failures":3,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T10:31:16+00:00","username":"target007"}
+{"detail":{"consecutive_failures":4,"event_id":"AUTH-00150","ip_failures":4,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T10:31:53+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00151","failures":5,"lockout_seconds":3600.0,"strike":3,"user_agent":"Chrome"},"event":"ACCOUNT_LOCKED","ip":"198.51.100.77","severity":"ALERT","timestamp":"2026-08-01T10:32:30+00:00","username":"target007"}
+{"detail":{"consecutive_failures":0,"event_id":"AUTH-00151","ip_failures":5,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T10:32:30+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00152","reasons":["account"],"retry_after":3563.0,"user_agent":"Mobile App"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T10:33:07+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00153","reasons":["account"],"retry_after":3526.0,"user_agent":"Mobile App"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T10:33:44+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00154","reasons":["account"],"retry_after":3489.0,"user_agent":"Mobile App"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T10:34:21+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00155","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.20","severity":"INFO","timestamp":"2026-08-01T10:34:58+00:00","username":"user001"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00156","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.78","severity":"INFO","timestamp":"2026-08-01T10:35:35+00:00","username":"user017"}
+{"detail":{"event_id":"AUTH-00157","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.106","severity":"INFO","timestamp":"2026-08-01T10:36:12+00:00","username":"user006"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00158","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.150","severity":"INFO","timestamp":"2026-08-01T10:36:49+00:00","username":"user001"}
+{"detail":{"event_id":"AUTH-00159","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.145","severity":"INFO","timestamp":"2026-08-01T10:37:26+00:00","username":"user028"}
+{"detail":{"event_id":"AUTH-00160","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.145","severity":"INFO","timestamp":"2026-08-01T10:38:03+00:00","username":"user039"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00161","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.170","severity":"INFO","timestamp":"2026-08-01T10:38:40+00:00","username":"user025"}
+{"detail":{"event_id":"AUTH-00162","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.229","severity":"INFO","timestamp":"2026-08-01T10:39:17+00:00","username":"user010"}
+{"detail":{"event_id":"AUTH-00163","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.240","severity":"INFO","timestamp":"2026-08-01T10:39:54+00:00","username":"user032"}
+{"detail":{"consecutive_failures":2,"event_id":"AUTH-00164","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.228","severity":"INFO","timestamp":"2026-08-01T10:40:31+00:00","username":"user001"}
+{"detail":{"event_id":"AUTH-00165","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.126","severity":"INFO","timestamp":"2026-08-01T10:41:08+00:00","username":"user038"}
+{"detail":{"event_id":"AUTH-00166","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.1","severity":"INFO","timestamp":"2026-08-01T10:41:45+00:00","username":"user017"}
+{"detail":{"event_id":"AUTH-00167","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.82","severity":"INFO","timestamp":"2026-08-01T10:42:22+00:00","username":"user005"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00168","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.82","severity":"INFO","timestamp":"2026-08-01T10:42:59+00:00","username":"user015"}
+{"detail":{"event_id":"AUTH-00169","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.9","severity":"INFO","timestamp":"2026-08-01T10:43:36+00:00","username":"user006"}
+{"detail":{"event_id":"AUTH-00170","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.180","severity":"INFO","timestamp":"2026-08-01T10:44:13+00:00","username":"user002"}
+{"detail":{"event_id":"AUTH-00171","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.58","severity":"INFO","timestamp":"2026-08-01T10:44:50+00:00","username":"user006"}
+{"detail":{"event_id":"AUTH-00172","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.6","severity":"INFO","timestamp":"2026-08-01T10:45:27+00:00","username":"user032"}
+{"detail":{"consecutive_failures":3,"event_id":"AUTH-00173","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.186","severity":"INFO","timestamp":"2026-08-01T10:46:04+00:00","username":"user001"}
+{"detail":{"event_id":"AUTH-00174","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.211","severity":"INFO","timestamp":"2026-08-01T10:46:41+00:00","username":"user026"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00175","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.43","severity":"INFO","timestamp":"2026-08-01T10:47:18+00:00","username":"user009"}
+{"detail":{"event_id":"AUTH-00176","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.141","severity":"INFO","timestamp":"2026-08-01T10:47:55+00:00","username":"user008"}
+{"detail":{"event_id":"AUTH-00177","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.196","severity":"INFO","timestamp":"2026-08-01T10:48:32+00:00","username":"user032"}
+{"detail":{"event_id":"AUTH-00178","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.73","severity":"INFO","timestamp":"2026-08-01T10:49:09+00:00","username":"user010"}
+{"detail":{"event_id":"AUTH-00179","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.122","severity":"INFO","timestamp":"2026-08-01T10:49:46+00:00","username":"user011"}
+{"detail":{"event_id":"AUTH-00180","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.220","severity":"INFO","timestamp":"2026-08-01T10:50:23+00:00","username":"user019"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00181","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.115","severity":"INFO","timestamp":"2026-08-01T10:51:00+00:00","username":"user032"}
+{"detail":{"event_id":"AUTH-00182","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.74","severity":"INFO","timestamp":"2026-08-01T10:51:37+00:00","username":"user041"}
+{"detail":{"event_id":"AUTH-00183","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.86","severity":"INFO","timestamp":"2026-08-01T10:52:14+00:00","username":"user013"}
+{"detail":{"event_id":"AUTH-00184","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.64","severity":"INFO","timestamp":"2026-08-01T10:52:51+00:00","username":"user043"}
+{"detail":{"event_id":"AUTH-00185","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.40","severity":"INFO","timestamp":"2026-08-01T10:53:28+00:00","username":"user031"}
+{"detail":{"event_id":"AUTH-00186","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.21","severity":"INFO","timestamp":"2026-08-01T10:54:05+00:00","username":"user012"}
+{"detail":{"event_id":"AUTH-00187","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.130","severity":"INFO","timestamp":"2026-08-01T10:54:42+00:00","username":"user011"}
+{"detail":{"event_id":"AUTH-00188","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.206","severity":"INFO","timestamp":"2026-08-01T10:55:19+00:00","username":"user001"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00189","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.219","severity":"INFO","timestamp":"2026-08-01T10:55:56+00:00","username":"user016"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00190","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.235","severity":"INFO","timestamp":"2026-08-01T10:56:33+00:00","username":"user007"}
+{"detail":{"event_id":"AUTH-00191","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.81","severity":"INFO","timestamp":"2026-08-01T10:57:10+00:00","username":"user007"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00192","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.39","severity":"INFO","timestamp":"2026-08-01T10:57:47+00:00","username":"user034"}
+{"detail":{"event_id":"AUTH-00193","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.114","severity":"INFO","timestamp":"2026-08-01T10:58:24+00:00","username":"user013"}
+{"detail":{"event_id":"AUTH-00194","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.168","severity":"INFO","timestamp":"2026-08-01T10:59:01+00:00","username":"user044"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00195","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.57","severity":"INFO","timestamp":"2026-08-01T10:59:38+00:00","username":"user021"}
+{"detail":{"event_id":"AUTH-00196","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.215","severity":"INFO","timestamp":"2026-08-01T11:00:15+00:00","username":"user031"}
+{"detail":{"event_id":"AUTH-00197","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.223","severity":"INFO","timestamp":"2026-08-01T11:00:52+00:00","username":"user028"}
+{"detail":{"event_id":"AUTH-00198","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.60","severity":"INFO","timestamp":"2026-08-01T11:01:29+00:00","username":"user008"}
+{"detail":{"event_id":"AUTH-00199","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.54","severity":"INFO","timestamp":"2026-08-01T11:02:06+00:00","username":"user038"}
+{"detail":{"event_id":"AUTH-00200","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.204","severity":"INFO","timestamp":"2026-08-01T11:02:43+00:00","username":"user039"}
+{"detail":{"event_id":"AUTH-00201","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.145","severity":"INFO","timestamp":"2026-08-01T11:03:20+00:00","username":"user008"}
+{"detail":{"event_id":"AUTH-00202","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.48","severity":"INFO","timestamp":"2026-08-01T11:03:57+00:00","username":"user038"}
+{"detail":{"event_id":"AUTH-00203","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.83","severity":"INFO","timestamp":"2026-08-01T11:04:34+00:00","username":"user032"}
+{"detail":{"event_id":"AUTH-00204","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.85","severity":"INFO","timestamp":"2026-08-01T11:05:11+00:00","username":"user038"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00205","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.116","severity":"INFO","timestamp":"2026-08-01T11:05:48+00:00","username":"user002"}
+{"detail":{"event_id":"AUTH-00206","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.218","severity":"INFO","timestamp":"2026-08-01T11:06:25+00:00","username":"user045"}
+{"detail":{"event_id":"AUTH-00207","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.117","severity":"INFO","timestamp":"2026-08-01T11:07:02+00:00","username":"user045"}
+{"detail":{"event_id":"AUTH-00208","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.183","severity":"INFO","timestamp":"2026-08-01T11:07:39+00:00","username":"user018"}
+{"detail":{"event_id":"AUTH-00209","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.43","severity":"INFO","timestamp":"2026-08-01T11:08:16+00:00","username":"user002"}
+{"detail":{"event_id":"AUTH-00210","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.196","severity":"INFO","timestamp":"2026-08-01T11:08:53+00:00","username":"user019"}
+{"detail":{"event_id":"AUTH-00211","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.207","severity":"INFO","timestamp":"2026-08-01T11:09:30+00:00","username":"user040"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00212","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.61","severity":"INFO","timestamp":"2026-08-01T11:10:07+00:00","username":"user011"}
+{"detail":{"event_id":"AUTH-00213","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.219","severity":"INFO","timestamp":"2026-08-01T11:10:44+00:00","username":"user028"}
+{"detail":{"event_id":"AUTH-00214","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.180","severity":"INFO","timestamp":"2026-08-01T11:11:21+00:00","username":"user026"}
+{"detail":{"event_id":"AUTH-00215","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.131","severity":"INFO","timestamp":"2026-08-01T11:11:58+00:00","username":"user004"}
+{"detail":{"event_id":"AUTH-00216","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.58","severity":"INFO","timestamp":"2026-08-01T11:12:35+00:00","username":"user029"}
+{"detail":{"event_id":"AUTH-00217","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.197","severity":"INFO","timestamp":"2026-08-01T11:13:12+00:00","username":"user015"}
+{"detail":{"event_id":"AUTH-00218","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.122","severity":"INFO","timestamp":"2026-08-01T11:13:49+00:00","username":"user026"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00219","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.47","severity":"INFO","timestamp":"2026-08-01T11:14:26+00:00","username":"user024"}
+{"detail":{"event_id":"AUTH-00220","reasons":["account"],"retry_after":1047.0,"user_agent":"Mobile App"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T11:15:03+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00221","reasons":["account"],"retry_after":1010.0,"user_agent":"Mobile App"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T11:15:40+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00222","reasons":["account"],"retry_after":973.0,"user_agent":"Chrome"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T11:16:17+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00223","reasons":["account"],"retry_after":936.0,"user_agent":"Firefox"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T11:16:54+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00224","reasons":["account"],"retry_after":899.0,"user_agent":"Mobile App"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T11:17:31+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00225","reasons":["account"],"retry_after":862.0,"user_agent":"Mobile App"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T11:18:08+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00226","reasons":["account"],"retry_after":825.0,"user_agent":"Chrome"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T11:18:45+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00227","reasons":["account"],"retry_after":788.0,"user_agent":"Firefox"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T11:19:22+00:00","username":"target007"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00228","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.138","severity":"INFO","timestamp":"2026-08-01T11:19:59+00:00","username":"user026"}
+{"detail":{"event_id":"AUTH-00229","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.148","severity":"INFO","timestamp":"2026-08-01T11:20:36+00:00","username":"user028"}
+{"detail":{"event_id":"AUTH-00230","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.215","severity":"INFO","timestamp":"2026-08-01T11:21:13+00:00","username":"user042"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00231","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.36","severity":"INFO","timestamp":"2026-08-01T11:21:50+00:00","username":"user021"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00232","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.99","severity":"INFO","timestamp":"2026-08-01T11:22:27+00:00","username":"user007"}
+{"detail":{"event_id":"AUTH-00233","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.15","severity":"INFO","timestamp":"2026-08-01T11:23:04+00:00","username":"user002"}
+{"detail":{"event_id":"AUTH-00234","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.226","severity":"INFO","timestamp":"2026-08-01T11:23:41+00:00","username":"user003"}
+{"detail":{"event_id":"AUTH-00235","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.81","severity":"INFO","timestamp":"2026-08-01T11:24:18+00:00","username":"user033"}
+{"detail":{"event_id":"AUTH-00236","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.228","severity":"INFO","timestamp":"2026-08-01T11:24:55+00:00","username":"user009"}
+{"detail":{"event_id":"AUTH-00237","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.85","severity":"INFO","timestamp":"2026-08-01T11:25:32+00:00","username":"user035"}
+{"detail":{"event_id":"AUTH-00238","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.169","severity":"INFO","timestamp":"2026-08-01T11:26:09+00:00","username":"user009"}
+{"detail":{"event_id":"AUTH-00239","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.125","severity":"INFO","timestamp":"2026-08-01T11:26:46+00:00","username":"user032"}
+{"detail":{"event_id":"AUTH-00240","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.196","severity":"INFO","timestamp":"2026-08-01T11:27:23+00:00","username":"user014"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00241","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.219","severity":"INFO","timestamp":"2026-08-01T11:28:00+00:00","username":"user001"}
+{"detail":{"event_id":"AUTH-00242","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.133","severity":"INFO","timestamp":"2026-08-01T11:28:37+00:00","username":"user035"}
+{"detail":{"event_id":"AUTH-00243","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.73","severity":"INFO","timestamp":"2026-08-01T11:29:14+00:00","username":"user037"}
+{"detail":{"event_id":"AUTH-00244","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.2","severity":"INFO","timestamp":"2026-08-01T11:29:51+00:00","username":"user038"}
+{"detail":{"event_id":"AUTH-00245","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.117","severity":"INFO","timestamp":"2026-08-01T11:30:28+00:00","username":"user004"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00246","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.144","severity":"INFO","timestamp":"2026-08-01T11:31:05+00:00","username":"user023"}
+{"detail":{"event_id":"AUTH-00247","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.84","severity":"INFO","timestamp":"2026-08-01T11:31:42+00:00","username":"user039"}
+{"detail":{"event_id":"AUTH-00248","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.240","severity":"INFO","timestamp":"2026-08-01T11:32:19+00:00","username":"user016"}
+{"detail":{"event_id":"AUTH-00249","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.62","severity":"INFO","timestamp":"2026-08-01T11:32:56+00:00","username":"user013"}
+{"detail":{"event_id":"AUTH-00250","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.56","severity":"INFO","timestamp":"2026-08-01T11:33:33+00:00","username":"user009"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00251","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.118","severity":"INFO","timestamp":"2026-08-01T11:34:10+00:00","username":"user003"}
+{"detail":{"event_id":"AUTH-00252","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.93","severity":"INFO","timestamp":"2026-08-01T11:34:47+00:00","username":"user038"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00253","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.43","severity":"INFO","timestamp":"2026-08-01T11:35:24+00:00","username":"user042"}
+{"detail":{"event_id":"AUTH-00254","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.118","severity":"INFO","timestamp":"2026-08-01T11:36:01+00:00","username":"user013"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00255","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.4","severity":"INFO","timestamp":"2026-08-01T11:36:38+00:00","username":"user041"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00256","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.169","severity":"INFO","timestamp":"2026-08-01T11:37:15+00:00","username":"user006"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00257","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.29","severity":"INFO","timestamp":"2026-08-01T11:37:52+00:00","username":"user025"}
+{"detail":{"event_id":"AUTH-00258","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.223","severity":"INFO","timestamp":"2026-08-01T11:38:29+00:00","username":"user003"}
+{"detail":{"event_id":"AUTH-00259","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.79","severity":"INFO","timestamp":"2026-08-01T11:39:06+00:00","username":"user035"}
+{"detail":{"event_id":"AUTH-00260","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.197","severity":"INFO","timestamp":"2026-08-01T11:39:43+00:00","username":"user020"}
+{"detail":{"event_id":"AUTH-00261","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.106","severity":"INFO","timestamp":"2026-08-01T11:40:20+00:00","username":"user002"}
+{"detail":{"event_id":"AUTH-00262","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.217","severity":"INFO","timestamp":"2026-08-01T11:40:57+00:00","username":"user021"}
+{"detail":{"event_id":"AUTH-00263","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.160","severity":"INFO","timestamp":"2026-08-01T11:41:34+00:00","username":"user003"}
+{"detail":{"event_id":"AUTH-00264","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.37","severity":"INFO","timestamp":"2026-08-01T11:42:11+00:00","username":"user042"}
+{"detail":{"event_id":"AUTH-00265","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.145","severity":"INFO","timestamp":"2026-08-01T11:42:48+00:00","username":"user012"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00266","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.75","severity":"INFO","timestamp":"2026-08-01T11:43:25+00:00","username":"user005"}
+{"detail":{"event_id":"AUTH-00267","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.118","severity":"INFO","timestamp":"2026-08-01T11:44:02+00:00","username":"user036"}
+{"detail":{"event_id":"AUTH-00268","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.146","severity":"INFO","timestamp":"2026-08-01T11:44:39+00:00","username":"user020"}
+{"detail":{"event_id":"AUTH-00269","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.59","severity":"INFO","timestamp":"2026-08-01T11:45:16+00:00","username":"user014"}
+{"detail":{"event_id":"AUTH-00270","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.7","severity":"INFO","timestamp":"2026-08-01T11:45:53+00:00","username":"user012"}
+{"detail":{"event_id":"AUTH-00271","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.232","severity":"INFO","timestamp":"2026-08-01T11:46:30+00:00","username":"user018"}
+{"detail":{"event_id":"AUTH-00272","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.166","severity":"INFO","timestamp":"2026-08-01T11:47:07+00:00","username":"user037"}
+{"detail":{"event_id":"AUTH-00273","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.151","severity":"INFO","timestamp":"2026-08-01T11:47:44+00:00","username":"user041"}
+{"detail":{"event_id":"AUTH-00274","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.69","severity":"INFO","timestamp":"2026-08-01T11:48:21+00:00","username":"user010"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00275","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.44","severity":"INFO","timestamp":"2026-08-01T11:48:58+00:00","username":"user015"}
+{"detail":{"event_id":"AUTH-00276","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.39","severity":"INFO","timestamp":"2026-08-01T11:49:35+00:00","username":"user028"}
+{"detail":{"event_id":"AUTH-00277","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.231","severity":"INFO","timestamp":"2026-08-01T11:50:12+00:00","username":"user044"}
+{"detail":{"event_id":"AUTH-00278","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.92","severity":"INFO","timestamp":"2026-08-01T11:50:49+00:00","username":"user037"}
+{"detail":{"event_id":"AUTH-00279","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.1","severity":"INFO","timestamp":"2026-08-01T11:51:26+00:00","username":"user039"}
+{"detail":{"event_id":"AUTH-00280","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.204","severity":"INFO","timestamp":"2026-08-01T11:52:03+00:00","username":"user034"}
+{"detail":{"event_id":"AUTH-00281","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.237","severity":"INFO","timestamp":"2026-08-01T11:52:40+00:00","username":"user033"}
+{"detail":{"event_id":"AUTH-00282","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.238","severity":"INFO","timestamp":"2026-08-01T11:53:17+00:00","username":"user043"}
+{"detail":{"event_id":"AUTH-00283","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.106","severity":"INFO","timestamp":"2026-08-01T11:53:54+00:00","username":"user022"}
+{"detail":{"event_id":"AUTH-00284","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.121","severity":"INFO","timestamp":"2026-08-01T11:54:31+00:00","username":"user031"}
+{"detail":{"event_id":"AUTH-00285","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.20","severity":"INFO","timestamp":"2026-08-01T11:55:08+00:00","username":"user045"}
+{"detail":{"event_id":"AUTH-00286","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.55","severity":"INFO","timestamp":"2026-08-01T11:55:45+00:00","username":"user041"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00287","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.103","severity":"INFO","timestamp":"2026-08-01T11:56:22+00:00","username":"user041"}
+{"detail":{"event_id":"AUTH-00288","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.32","severity":"INFO","timestamp":"2026-08-01T11:56:59+00:00","username":"user024"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00289","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.177","severity":"INFO","timestamp":"2026-08-01T11:57:36+00:00","username":"user003"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00290","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.20","severity":"INFO","timestamp":"2026-08-01T11:58:13+00:00","username":"user009"}
+{"detail":{"event_id":"AUTH-00291","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.127","severity":"INFO","timestamp":"2026-08-01T11:58:50+00:00","username":"user019"}
+{"detail":{"event_id":"AUTH-00292","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.234","severity":"INFO","timestamp":"2026-08-01T11:59:27+00:00","username":"user017"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00293","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T12:00:04+00:00","username":"target007"}
+{"detail":{"consecutive_failures":2,"event_id":"AUTH-00294","ip_failures":2,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T12:00:41+00:00","username":"target007"}
+{"detail":{"consecutive_failures":3,"event_id":"AUTH-00295","ip_failures":3,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T12:01:18+00:00","username":"target007"}
+{"detail":{"consecutive_failures":4,"event_id":"AUTH-00296","ip_failures":4,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T12:01:55+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00297","failures":5,"lockout_seconds":7200.0,"strike":4,"user_agent":"Firefox"},"event":"ACCOUNT_LOCKED","ip":"198.51.100.77","severity":"ALERT","timestamp":"2026-08-01T12:02:32+00:00","username":"target007"}
+{"detail":{"consecutive_failures":0,"event_id":"AUTH-00297","ip_failures":5,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"198.51.100.77","severity":"INFO","timestamp":"2026-08-01T12:02:32+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00298","reasons":["account"],"retry_after":7163.0,"user_agent":"Firefox"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T12:03:09+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00299","reasons":["account"],"retry_after":7126.0,"user_agent":"Chrome"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T12:03:46+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00300","reasons":["account"],"retry_after":7089.0,"user_agent":"Chrome"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T12:04:23+00:00","username":"target007"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00301","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.80","severity":"INFO","timestamp":"2026-08-01T12:05:00+00:00","username":"user037"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00302","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.110","severity":"INFO","timestamp":"2026-08-01T12:05:37+00:00","username":"user021"}
+{"detail":{"event_id":"AUTH-00303","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.97","severity":"INFO","timestamp":"2026-08-01T12:06:14+00:00","username":"user026"}
+{"detail":{"event_id":"AUTH-00304","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.215","severity":"INFO","timestamp":"2026-08-01T12:06:51+00:00","username":"user011"}
+{"detail":{"event_id":"AUTH-00305","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.26","severity":"INFO","timestamp":"2026-08-01T12:07:28+00:00","username":"user045"}
+{"detail":{"event_id":"AUTH-00306","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.32","severity":"INFO","timestamp":"2026-08-01T12:08:05+00:00","username":"user022"}
+{"detail":{"event_id":"AUTH-00307","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.196","severity":"INFO","timestamp":"2026-08-01T12:08:42+00:00","username":"user039"}
+{"detail":{"event_id":"AUTH-00308","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.169","severity":"INFO","timestamp":"2026-08-01T12:09:19+00:00","username":"user003"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00309","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.57","severity":"INFO","timestamp":"2026-08-01T12:09:56+00:00","username":"user005"}
+{"detail":{"event_id":"AUTH-00310","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.47","severity":"INFO","timestamp":"2026-08-01T12:10:33+00:00","username":"user043"}
+{"detail":{"event_id":"AUTH-00311","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.60","severity":"INFO","timestamp":"2026-08-01T12:11:10+00:00","username":"user025"}
+{"detail":{"event_id":"AUTH-00312","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.228","severity":"INFO","timestamp":"2026-08-01T12:11:47+00:00","username":"user028"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00313","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.195","severity":"INFO","timestamp":"2026-08-01T12:12:24+00:00","username":"user034"}
+{"detail":{"event_id":"AUTH-00314","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.101","severity":"INFO","timestamp":"2026-08-01T12:13:01+00:00","username":"user013"}
+{"detail":{"event_id":"AUTH-00315","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.194","severity":"INFO","timestamp":"2026-08-01T12:13:38+00:00","username":"user016"}
+{"detail":{"event_id":"AUTH-00316","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.159","severity":"INFO","timestamp":"2026-08-01T12:14:15+00:00","username":"user002"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00317","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.161","severity":"INFO","timestamp":"2026-08-01T12:14:52+00:00","username":"user002"}
+{"detail":{"event_id":"AUTH-00318","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.23","severity":"INFO","timestamp":"2026-08-01T12:15:29+00:00","username":"user025"}
+{"detail":{"event_id":"AUTH-00319","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.151","severity":"INFO","timestamp":"2026-08-01T12:16:06+00:00","username":"user034"}
+{"detail":{"event_id":"AUTH-00320","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.81","severity":"INFO","timestamp":"2026-08-01T12:16:43+00:00","username":"user010"}
+{"detail":{"event_id":"AUTH-00321","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.121","severity":"INFO","timestamp":"2026-08-01T12:17:20+00:00","username":"user011"}
+{"detail":{"event_id":"AUTH-00322","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.95","severity":"INFO","timestamp":"2026-08-01T12:17:57+00:00","username":"user026"}
+{"detail":{"event_id":"AUTH-00323","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.77","severity":"INFO","timestamp":"2026-08-01T12:18:34+00:00","username":"user007"}
+{"detail":{"event_id":"AUTH-00324","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.71","severity":"INFO","timestamp":"2026-08-01T12:19:11+00:00","username":"user036"}
+{"detail":{"event_id":"AUTH-00325","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.91","severity":"INFO","timestamp":"2026-08-01T12:19:48+00:00","username":"user022"}
+{"detail":{"event_id":"AUTH-00326","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.133","severity":"INFO","timestamp":"2026-08-01T12:20:25+00:00","username":"user026"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00327","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.158","severity":"INFO","timestamp":"2026-08-01T12:21:02+00:00","username":"user018"}
+{"detail":{"event_id":"AUTH-00328","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.2","severity":"INFO","timestamp":"2026-08-01T12:21:39+00:00","username":"user030"}
+{"detail":{"event_id":"AUTH-00329","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.202","severity":"INFO","timestamp":"2026-08-01T12:22:16+00:00","username":"user009"}
+{"detail":{"event_id":"AUTH-00330","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.162","severity":"INFO","timestamp":"2026-08-01T12:22:53+00:00","username":"user009"}
+{"detail":{"event_id":"AUTH-00331","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.66","severity":"INFO","timestamp":"2026-08-01T12:23:30+00:00","username":"user021"}
+{"detail":{"event_id":"AUTH-00332","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.181","severity":"INFO","timestamp":"2026-08-01T12:24:07+00:00","username":"user030"}
+{"detail":{"event_id":"AUTH-00333","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.151","severity":"INFO","timestamp":"2026-08-01T12:24:44+00:00","username":"user031"}
+{"detail":{"event_id":"AUTH-00334","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.150","severity":"INFO","timestamp":"2026-08-01T12:25:21+00:00","username":"user025"}
+{"detail":{"event_id":"AUTH-00335","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.223","severity":"INFO","timestamp":"2026-08-01T12:25:58+00:00","username":"user014"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00336","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.179","severity":"INFO","timestamp":"2026-08-01T12:26:35+00:00","username":"user031"}
+{"detail":{"event_id":"AUTH-00337","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.6","severity":"INFO","timestamp":"2026-08-01T12:27:12+00:00","username":"user022"}
+{"detail":{"event_id":"AUTH-00338","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.35","severity":"INFO","timestamp":"2026-08-01T12:27:49+00:00","username":"user037"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00339","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.80","severity":"INFO","timestamp":"2026-08-01T12:28:26+00:00","username":"user041"}
+{"detail":{"event_id":"AUTH-00340","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.13","severity":"INFO","timestamp":"2026-08-01T12:29:03+00:00","username":"user023"}
+{"detail":{"event_id":"AUTH-00341","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.75","severity":"INFO","timestamp":"2026-08-01T12:29:40+00:00","username":"user011"}
+{"detail":{"event_id":"AUTH-00342","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.143","severity":"INFO","timestamp":"2026-08-01T12:30:17+00:00","username":"user011"}
+{"detail":{"event_id":"AUTH-00343","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.179","severity":"INFO","timestamp":"2026-08-01T12:30:54+00:00","username":"user036"}
+{"detail":{"event_id":"AUTH-00344","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.79","severity":"INFO","timestamp":"2026-08-01T12:31:31+00:00","username":"user018"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00345","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.204","severity":"INFO","timestamp":"2026-08-01T12:32:08+00:00","username":"user017"}
+{"detail":{"event_id":"AUTH-00346","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.15","severity":"INFO","timestamp":"2026-08-01T12:32:45+00:00","username":"user020"}
+{"detail":{"event_id":"AUTH-00347","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.127","severity":"INFO","timestamp":"2026-08-01T12:33:22+00:00","username":"user044"}
+{"detail":{"event_id":"AUTH-00348","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.105","severity":"INFO","timestamp":"2026-08-01T12:33:59+00:00","username":"user035"}
+{"detail":{"event_id":"AUTH-00349","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.65","severity":"INFO","timestamp":"2026-08-01T12:34:36+00:00","username":"user023"}
+{"detail":{"event_id":"AUTH-00350","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.214","severity":"INFO","timestamp":"2026-08-01T12:35:13+00:00","username":"user022"}
+{"detail":{"event_id":"AUTH-00351","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.159","severity":"INFO","timestamp":"2026-08-01T12:35:50+00:00","username":"user032"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00352","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.172","severity":"INFO","timestamp":"2026-08-01T12:36:27+00:00","username":"user034"}
+{"detail":{"event_id":"AUTH-00353","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.108","severity":"INFO","timestamp":"2026-08-01T12:37:04+00:00","username":"user042"}
+{"detail":{"event_id":"AUTH-00354","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.134","severity":"INFO","timestamp":"2026-08-01T12:37:41+00:00","username":"user004"}
+{"detail":{"event_id":"AUTH-00355","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.109","severity":"INFO","timestamp":"2026-08-01T12:38:18+00:00","username":"user007"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00356","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.31","severity":"INFO","timestamp":"2026-08-01T12:38:55+00:00","username":"user012"}
+{"detail":{"event_id":"AUTH-00357","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.164","severity":"INFO","timestamp":"2026-08-01T12:39:32+00:00","username":"user031"}
+{"detail":{"event_id":"AUTH-00358","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.208","severity":"INFO","timestamp":"2026-08-01T12:40:09+00:00","username":"user028"}
+{"detail":{"event_id":"AUTH-00359","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.35","severity":"INFO","timestamp":"2026-08-01T12:40:46+00:00","username":"user034"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00360","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.157","severity":"INFO","timestamp":"2026-08-01T12:41:23+00:00","username":"user014"}
+{"detail":{"consecutive_failures":2,"event_id":"AUTH-00361","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.9","severity":"INFO","timestamp":"2026-08-01T12:42:00+00:00","username":"user014"}
+{"detail":{"event_id":"AUTH-00362","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.180","severity":"INFO","timestamp":"2026-08-01T12:42:37+00:00","username":"user041"}
+{"detail":{"event_id":"AUTH-00363","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.211","severity":"INFO","timestamp":"2026-08-01T12:43:14+00:00","username":"user044"}
+{"detail":{"event_id":"AUTH-00364","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.74","severity":"INFO","timestamp":"2026-08-01T12:43:51+00:00","username":"user002"}
+{"detail":{"event_id":"AUTH-00365","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.110","severity":"INFO","timestamp":"2026-08-01T12:44:28+00:00","username":"user043"}
+{"detail":{"event_id":"AUTH-00366","reasons":["account"],"retry_after":4647.0,"user_agent":"Mobile App"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T12:45:05+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00367","reasons":["account"],"retry_after":4610.0,"user_agent":"Mobile App"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T12:45:42+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00368","reasons":["account"],"retry_after":4573.0,"user_agent":"Chrome"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T12:46:19+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00369","reasons":["account"],"retry_after":4536.0,"user_agent":"Mobile App"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T12:46:56+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00370","reasons":["account"],"retry_after":4499.0,"user_agent":"Mobile App"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T12:47:33+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00371","reasons":["account"],"retry_after":4462.0,"user_agent":"Chrome"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T12:48:10+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00372","reasons":["account"],"retry_after":4425.0,"user_agent":"Chrome"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T12:48:47+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00373","reasons":["account"],"retry_after":4388.0,"user_agent":"Firefox"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T12:49:24+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00374","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.235","severity":"INFO","timestamp":"2026-08-01T12:50:01+00:00","username":"user025"}
+{"detail":{"event_id":"AUTH-00375","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.45","severity":"INFO","timestamp":"2026-08-01T12:50:38+00:00","username":"user043"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00376","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.185","severity":"INFO","timestamp":"2026-08-01T12:51:15+00:00","username":"user027"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00377","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.226","severity":"INFO","timestamp":"2026-08-01T12:51:52+00:00","username":"user015"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00378","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.6","severity":"INFO","timestamp":"2026-08-01T12:52:29+00:00","username":"user033"}
+{"detail":{"event_id":"AUTH-00379","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.159","severity":"INFO","timestamp":"2026-08-01T12:53:06+00:00","username":"user022"}
+{"detail":{"event_id":"AUTH-00380","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.200","severity":"INFO","timestamp":"2026-08-01T12:53:43+00:00","username":"user031"}
+{"detail":{"event_id":"AUTH-00381","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.201","severity":"INFO","timestamp":"2026-08-01T12:54:20+00:00","username":"user026"}
+{"detail":{"event_id":"AUTH-00382","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.176","severity":"INFO","timestamp":"2026-08-01T12:54:57+00:00","username":"user021"}
+{"detail":{"event_id":"AUTH-00383","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.78","severity":"INFO","timestamp":"2026-08-01T12:55:34+00:00","username":"user018"}
+{"detail":{"event_id":"AUTH-00384","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.21","severity":"INFO","timestamp":"2026-08-01T12:56:11+00:00","username":"user036"}
+{"detail":{"event_id":"AUTH-00385","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.195","severity":"INFO","timestamp":"2026-08-01T12:56:48+00:00","username":"user006"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00386","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.170","severity":"INFO","timestamp":"2026-08-01T12:57:25+00:00","username":"user018"}
+{"detail":{"event_id":"AUTH-00387","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.213","severity":"INFO","timestamp":"2026-08-01T12:58:02+00:00","username":"user015"}
+{"detail":{"event_id":"AUTH-00388","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.124","severity":"INFO","timestamp":"2026-08-01T12:58:39+00:00","username":"user030"}
+{"detail":{"event_id":"AUTH-00389","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.182","severity":"INFO","timestamp":"2026-08-01T12:59:16+00:00","username":"user038"}
+{"detail":{"event_id":"AUTH-00390","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.25","severity":"INFO","timestamp":"2026-08-01T12:59:53+00:00","username":"user030"}
+{"detail":{"event_id":"AUTH-00391","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.7","severity":"INFO","timestamp":"2026-08-01T13:00:30+00:00","username":"user039"}
+{"detail":{"event_id":"AUTH-00392","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.186","severity":"INFO","timestamp":"2026-08-01T13:01:07+00:00","username":"user022"}
+{"detail":{"event_id":"AUTH-00393","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.150","severity":"INFO","timestamp":"2026-08-01T13:01:44+00:00","username":"user024"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00394","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.233","severity":"INFO","timestamp":"2026-08-01T13:02:21+00:00","username":"user040"}
+{"detail":{"event_id":"AUTH-00395","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.87","severity":"INFO","timestamp":"2026-08-01T13:02:58+00:00","username":"user045"}
+{"detail":{"event_id":"AUTH-00396","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.72","severity":"INFO","timestamp":"2026-08-01T13:03:35+00:00","username":"user010"}
+{"detail":{"event_id":"AUTH-00397","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.108","severity":"INFO","timestamp":"2026-08-01T13:04:12+00:00","username":"user019"}
+{"detail":{"event_id":"AUTH-00398","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.233","severity":"INFO","timestamp":"2026-08-01T13:04:49+00:00","username":"user007"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00399","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.2","severity":"INFO","timestamp":"2026-08-01T13:05:26+00:00","username":"user034"}
+{"detail":{"event_id":"AUTH-00400","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.121","severity":"INFO","timestamp":"2026-08-01T13:06:03+00:00","username":"user014"}
+{"detail":{"event_id":"AUTH-00401","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.109","severity":"INFO","timestamp":"2026-08-01T13:06:40+00:00","username":"user023"}
+{"detail":{"event_id":"AUTH-00402","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.15","severity":"INFO","timestamp":"2026-08-01T13:07:17+00:00","username":"user011"}
+{"detail":{"event_id":"AUTH-00403","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.122","severity":"INFO","timestamp":"2026-08-01T13:07:54+00:00","username":"user030"}
+{"detail":{"event_id":"AUTH-00404","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.205","severity":"INFO","timestamp":"2026-08-01T13:08:31+00:00","username":"user042"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00405","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.153","severity":"INFO","timestamp":"2026-08-01T13:09:08+00:00","username":"user023"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00406","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.196","severity":"INFO","timestamp":"2026-08-01T13:09:45+00:00","username":"user004"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00407","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.55","severity":"INFO","timestamp":"2026-08-01T13:10:22+00:00","username":"user035"}
+{"detail":{"event_id":"AUTH-00408","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.100","severity":"INFO","timestamp":"2026-08-01T13:10:59+00:00","username":"user029"}
+{"detail":{"event_id":"AUTH-00409","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.18","severity":"INFO","timestamp":"2026-08-01T13:11:36+00:00","username":"user018"}
+{"detail":{"consecutive_failures":2,"event_id":"AUTH-00410","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.156","severity":"INFO","timestamp":"2026-08-01T13:12:13+00:00","username":"user004"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00411","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.202","severity":"INFO","timestamp":"2026-08-01T13:12:50+00:00","username":"user016"}
+{"detail":{"event_id":"AUTH-00412","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.215","severity":"INFO","timestamp":"2026-08-01T13:13:27+00:00","username":"user027"}
+{"detail":{"event_id":"AUTH-00413","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.13","severity":"INFO","timestamp":"2026-08-01T13:14:04+00:00","username":"user001"}
+{"detail":{"event_id":"AUTH-00414","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.234","severity":"INFO","timestamp":"2026-08-01T13:14:41+00:00","username":"user024"}
+{"detail":{"event_id":"AUTH-00415","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.99","severity":"INFO","timestamp":"2026-08-01T13:15:18+00:00","username":"user031"}
+{"detail":{"event_id":"AUTH-00416","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.84","severity":"INFO","timestamp":"2026-08-01T13:15:55+00:00","username":"user035"}
+{"detail":{"event_id":"AUTH-00417","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.102","severity":"INFO","timestamp":"2026-08-01T13:16:32+00:00","username":"user003"}
+{"detail":{"event_id":"AUTH-00418","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.231","severity":"INFO","timestamp":"2026-08-01T13:17:09+00:00","username":"user017"}
+{"detail":{"event_id":"AUTH-00419","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.224","severity":"INFO","timestamp":"2026-08-01T13:17:46+00:00","username":"user045"}
+{"detail":{"event_id":"AUTH-00420","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.164","severity":"INFO","timestamp":"2026-08-01T13:18:23+00:00","username":"user024"}
+{"detail":{"event_id":"AUTH-00421","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.86","severity":"INFO","timestamp":"2026-08-01T13:19:00+00:00","username":"user021"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00422","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.211","severity":"INFO","timestamp":"2026-08-01T13:19:37+00:00","username":"user024"}
+{"detail":{"event_id":"AUTH-00423","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.170","severity":"INFO","timestamp":"2026-08-01T13:20:14+00:00","username":"user022"}
+{"detail":{"event_id":"AUTH-00424","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.44","severity":"INFO","timestamp":"2026-08-01T13:20:51+00:00","username":"user028"}
+{"detail":{"event_id":"AUTH-00425","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.36","severity":"INFO","timestamp":"2026-08-01T13:21:28+00:00","username":"user034"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00426","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.75","severity":"INFO","timestamp":"2026-08-01T13:22:05+00:00","username":"user013"}
+{"detail":{"event_id":"AUTH-00427","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.200","severity":"INFO","timestamp":"2026-08-01T13:22:42+00:00","username":"user042"}
+{"detail":{"event_id":"AUTH-00428","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.130","severity":"INFO","timestamp":"2026-08-01T13:23:19+00:00","username":"user019"}
+{"detail":{"event_id":"AUTH-00429","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.99","severity":"INFO","timestamp":"2026-08-01T13:23:56+00:00","username":"user036"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00430","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.70","severity":"INFO","timestamp":"2026-08-01T13:24:33+00:00","username":"user009"}
+{"detail":{"event_id":"AUTH-00431","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.193","severity":"INFO","timestamp":"2026-08-01T13:25:10+00:00","username":"user041"}
+{"detail":{"event_id":"AUTH-00432","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.60","severity":"INFO","timestamp":"2026-08-01T13:25:47+00:00","username":"user015"}
+{"detail":{"event_id":"AUTH-00433","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.128","severity":"INFO","timestamp":"2026-08-01T13:26:24+00:00","username":"user014"}
+{"detail":{"event_id":"AUTH-00434","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.136","severity":"INFO","timestamp":"2026-08-01T13:27:01+00:00","username":"user041"}
+{"detail":{"event_id":"AUTH-00435","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.6","severity":"INFO","timestamp":"2026-08-01T13:27:38+00:00","username":"user010"}
+{"detail":{"event_id":"AUTH-00436","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.73","severity":"INFO","timestamp":"2026-08-01T13:28:15+00:00","username":"user042"}
+{"detail":{"event_id":"AUTH-00437","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.190","severity":"INFO","timestamp":"2026-08-01T13:28:52+00:00","username":"user001"}
+{"detail":{"event_id":"AUTH-00438","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.14","severity":"INFO","timestamp":"2026-08-01T13:29:29+00:00","username":"user036"}
+{"detail":{"event_id":"AUTH-00439","reasons":["account"],"retry_after":1946.0,"user_agent":"Firefox"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T13:30:06+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00440","reasons":["account"],"retry_after":1909.0,"user_agent":"Firefox"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T13:30:43+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00441","reasons":["account"],"retry_after":1872.0,"user_agent":"Firefox"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T13:31:20+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00442","reasons":["account"],"retry_after":1835.0,"user_agent":"Firefox"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T13:31:57+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00443","reasons":["account"],"retry_after":1798.0,"user_agent":"Firefox"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T13:32:34+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00444","reasons":["account"],"retry_after":1761.0,"user_agent":"Chrome"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T13:33:11+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00445","reasons":["account"],"retry_after":1724.0,"user_agent":"Mobile App"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T13:33:48+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00446","reasons":["account"],"retry_after":1687.0,"user_agent":"Mobile App"},"event":"ATTEMPT_BLOCKED","ip":"198.51.100.77","severity":"WARNING","timestamp":"2026-08-01T13:34:25+00:00","username":"target007"}
+{"detail":{"event_id":"AUTH-00447","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.123","severity":"INFO","timestamp":"2026-08-01T13:35:02+00:00","username":"user019"}
+{"detail":{"event_id":"AUTH-00448","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.219","severity":"INFO","timestamp":"2026-08-01T13:35:39+00:00","username":"user025"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00449","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.44","severity":"INFO","timestamp":"2026-08-01T13:36:16+00:00","username":"user007"}
+{"detail":{"event_id":"AUTH-00450","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.154","severity":"INFO","timestamp":"2026-08-01T13:36:53+00:00","username":"user025"}
+{"detail":{"event_id":"AUTH-00451","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.191","severity":"INFO","timestamp":"2026-08-01T13:37:30+00:00","username":"user024"}
+{"detail":{"event_id":"AUTH-00452","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.131","severity":"INFO","timestamp":"2026-08-01T13:38:07+00:00","username":"user020"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00453","ip_failures":1,"user_agent":"Chrome"},"event":"LOGIN_FAILURE","ip":"192.0.2.31","severity":"INFO","timestamp":"2026-08-01T13:38:44+00:00","username":"user010"}
+{"detail":{"event_id":"AUTH-00454","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.189","severity":"INFO","timestamp":"2026-08-01T13:39:21+00:00","username":"user032"}
+{"detail":{"event_id":"AUTH-00455","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.11","severity":"INFO","timestamp":"2026-08-01T13:39:58+00:00","username":"user001"}
+{"detail":{"event_id":"AUTH-00456","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.181","severity":"INFO","timestamp":"2026-08-01T13:40:35+00:00","username":"user004"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00457","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.208","severity":"INFO","timestamp":"2026-08-01T13:41:12+00:00","username":"user019"}
+{"detail":{"event_id":"AUTH-00458","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.95","severity":"INFO","timestamp":"2026-08-01T13:41:49+00:00","username":"user036"}
+{"detail":{"event_id":"AUTH-00459","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.144","severity":"INFO","timestamp":"2026-08-01T13:42:26+00:00","username":"user013"}
+{"detail":{"event_id":"AUTH-00460","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.77","severity":"INFO","timestamp":"2026-08-01T13:43:03+00:00","username":"user010"}
+{"detail":{"event_id":"AUTH-00461","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.67","severity":"INFO","timestamp":"2026-08-01T13:43:40+00:00","username":"user018"}
+{"detail":{"event_id":"AUTH-00462","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.102","severity":"INFO","timestamp":"2026-08-01T13:44:17+00:00","username":"user013"}
+{"detail":{"event_id":"AUTH-00463","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.240","severity":"INFO","timestamp":"2026-08-01T13:44:54+00:00","username":"user042"}
+{"detail":{"event_id":"AUTH-00464","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.128","severity":"INFO","timestamp":"2026-08-01T13:45:31+00:00","username":"user032"}
+{"detail":{"event_id":"AUTH-00465","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.210","severity":"INFO","timestamp":"2026-08-01T13:46:08+00:00","username":"user044"}
+{"detail":{"event_id":"AUTH-00466","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.110","severity":"INFO","timestamp":"2026-08-01T13:46:45+00:00","username":"user021"}
+{"detail":{"event_id":"AUTH-00467","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.225","severity":"INFO","timestamp":"2026-08-01T13:47:22+00:00","username":"user034"}
+{"detail":{"event_id":"AUTH-00468","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.140","severity":"INFO","timestamp":"2026-08-01T13:47:59+00:00","username":"user032"}
+{"detail":{"event_id":"AUTH-00469","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.175","severity":"INFO","timestamp":"2026-08-01T13:48:36+00:00","username":"user035"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00470","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.34","severity":"INFO","timestamp":"2026-08-01T13:49:13+00:00","username":"user004"}
+{"detail":{"event_id":"AUTH-00471","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.37","severity":"INFO","timestamp":"2026-08-01T13:49:50+00:00","username":"user028"}
+{"detail":{"event_id":"AUTH-00472","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.225","severity":"INFO","timestamp":"2026-08-01T13:50:27+00:00","username":"user011"}
+{"detail":{"event_id":"AUTH-00473","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.151","severity":"INFO","timestamp":"2026-08-01T13:51:04+00:00","username":"user040"}
+{"detail":{"event_id":"AUTH-00474","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.224","severity":"INFO","timestamp":"2026-08-01T13:51:41+00:00","username":"user005"}
+{"detail":{"event_id":"AUTH-00475","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.147","severity":"INFO","timestamp":"2026-08-01T13:52:18+00:00","username":"user036"}
+{"detail":{"event_id":"AUTH-00476","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.160","severity":"INFO","timestamp":"2026-08-01T13:52:55+00:00","username":"user033"}
+{"detail":{"event_id":"AUTH-00477","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.64","severity":"INFO","timestamp":"2026-08-01T13:53:32+00:00","username":"user035"}
+{"detail":{"event_id":"AUTH-00478","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.31","severity":"INFO","timestamp":"2026-08-01T13:54:09+00:00","username":"user040"}
+{"detail":{"event_id":"AUTH-00479","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.80","severity":"INFO","timestamp":"2026-08-01T13:54:46+00:00","username":"user005"}
+{"detail":{"event_id":"AUTH-00480","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.31","severity":"INFO","timestamp":"2026-08-01T13:55:23+00:00","username":"user030"}
+{"detail":{"event_id":"AUTH-00481","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.32","severity":"INFO","timestamp":"2026-08-01T13:56:00+00:00","username":"user035"}
+{"detail":{"event_id":"AUTH-00482","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.12","severity":"INFO","timestamp":"2026-08-01T13:56:37+00:00","username":"user034"}
+{"detail":{"event_id":"AUTH-00483","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.152","severity":"INFO","timestamp":"2026-08-01T13:57:14+00:00","username":"user037"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00484","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.65","severity":"INFO","timestamp":"2026-08-01T13:57:51+00:00","username":"user038"}
+{"detail":{"event_id":"AUTH-00485","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.122","severity":"INFO","timestamp":"2026-08-01T13:58:28+00:00","username":"user044"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00486","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.209","severity":"INFO","timestamp":"2026-08-01T13:59:05+00:00","username":"user005"}
+{"detail":{"event_id":"AUTH-00487","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.240","severity":"INFO","timestamp":"2026-08-01T13:59:42+00:00","username":"user044"}
+{"detail":{"event_id":"AUTH-00488","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.40","severity":"INFO","timestamp":"2026-08-01T14:00:19+00:00","username":"user033"}
+{"detail":{"event_id":"AUTH-00489","user_agent":"Chrome"},"event":"LOGIN_SUCCESS","ip":"192.0.2.224","severity":"INFO","timestamp":"2026-08-01T14:00:56+00:00","username":"user020"}
+{"detail":{"event_id":"AUTH-00490","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.72","severity":"INFO","timestamp":"2026-08-01T14:01:33+00:00","username":"user007"}
+{"detail":{"event_id":"AUTH-00491","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.52","severity":"INFO","timestamp":"2026-08-01T14:02:10+00:00","username":"user004"}
+{"detail":{"event_id":"AUTH-00492","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.71","severity":"INFO","timestamp":"2026-08-01T14:02:47+00:00","username":"user018"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00493","ip_failures":1,"user_agent":"Mobile App"},"event":"LOGIN_FAILURE","ip":"192.0.2.124","severity":"INFO","timestamp":"2026-08-01T14:03:24+00:00","username":"user003"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00494","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.105","severity":"INFO","timestamp":"2026-08-01T14:04:01+00:00","username":"user017"}
+{"detail":{"consecutive_failures":1,"event_id":"AUTH-00495","ip_failures":1,"user_agent":"Firefox"},"event":"LOGIN_FAILURE","ip":"192.0.2.141","severity":"INFO","timestamp":"2026-08-01T14:04:38+00:00","username":"user024"}
+{"detail":{"event_id":"AUTH-00496","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.136","severity":"INFO","timestamp":"2026-08-01T14:05:15+00:00","username":"user033"}
+{"detail":{"event_id":"AUTH-00497","user_agent":"Firefox"},"event":"LOGIN_SUCCESS","ip":"192.0.2.47","severity":"INFO","timestamp":"2026-08-01T14:05:52+00:00","username":"user039"}
+{"detail":{"event_id":"AUTH-00498","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.123","severity":"INFO","timestamp":"2026-08-01T14:06:29+00:00","username":"user031"}
+{"detail":{"event_id":"AUTH-00499","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.132","severity":"INFO","timestamp":"2026-08-01T14:07:06+00:00","username":"user009"}
+{"detail":{"event_id":"AUTH-00500","user_agent":"Mobile App"},"event":"LOGIN_SUCCESS","ip":"192.0.2.67","severity":"INFO","timestamp":"2026-08-01T14:07:43+00:00","username":"user008"}

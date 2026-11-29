@@ -1,0 +1,64 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- /home/claude/login-attempt-control/v/bin/python
+cachedir: .pytest_cache
+rootdir: /home/claude/login-attempt-control
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 38 items
+
+tests/test_guard.py::test_locks_after_exactly_five_consecutive_failures PASSED [  2%]
+tests/test_guard.py::test_lockout_is_fifteen_minutes PASSED              [  5%]
+tests/test_guard.py::test_authenticator_not_called_while_locked PASSED   [  7%]
+tests/test_guard.py::test_lock_follows_account_across_ips PASSED         [ 10%]
+tests/test_guard.py::test_username_is_normalised PASSED                  [ 13%]
+tests/test_guard.py::test_success_resets_consecutive_counter PASSED      [ 15%]
+tests/test_guard.py::test_counter_expires_after_idle_ttl PASSED          [ 18%]
+tests/test_guard.py::test_progressive_delay_throttles_rapid_retries PASSED [ 21%]
+tests/test_guard.py::test_delay_doubles_and_is_capped PASSED             [ 23%]
+tests/test_guard.py::test_progressive_delay_can_be_disabled PASSED       [ 26%]
+tests/test_guard.py::test_repeat_lockouts_escalate_then_cap PASSED       [ 28%]
+tests/test_guard.py::test_strikes_decay_after_quiet_period PASSED        [ 31%]
+tests/test_guard.py::test_ip_lock_catches_password_spraying PASSED       [ 34%]
+tests/test_guard.py::test_ip_success_does_not_reset_ip_counter PASSED    [ 36%]
+tests/test_guard.py::test_unknown_and_known_users_are_treated_identically PASSED [ 39%]
+tests/test_guard.py::test_ipv6_is_bucketed_by_slash_64 PASSED            [ 42%]
+tests/test_guard.py::test_invalid_ip_rejected PASSED                     [ 44%]
+tests/test_guard.py::test_admin_unlock_audited PASSED                    [ 47%]
+tests/test_guard.py::test_exception_in_authenticator_releases_slot PASSED [ 50%]
+tests/test_guard.py::test_audit_sink_failure_does_not_break_auth PASSED  [ 52%]
+tests/test_guard.py::test_concurrent_guesses_cannot_exceed_budget PASSED [ 55%]
+tests/test_guard.py::test_config_validation PASSED                       [ 57%]
+tests/test_guard.py::test_purge_removes_idle_records PASSED              [ 60%]
+tests/test_guard.py::test_clock_is_injected_not_global PASSED            [ 63%]
+tests/test_simulation.py::test_bruteforce_simulation_passes PASSED       [ 65%]
+tests/test_simulation.py::test_spray_and_distributed_simulation_passes PASSED [ 68%]
+tests/test_simulation.py::test_replay_provided_dataset_blocks_attacker_without_false_positives PASSED [ 71%]
+tests/test_simulation.py::test_cli_end_to_end PASSED                     [ 73%]
+tests/test_store_audit.py::test_store_roundtrip_and_delete[memory] PASSED [ 76%]
+tests/test_store_audit.py::test_store_roundtrip_and_delete[sqlite] PASSED [ 78%]
+tests/test_store_audit.py::test_store_purge[memory] PASSED               [ 81%]
+tests/test_store_audit.py::test_store_purge[sqlite] PASSED               [ 84%]
+tests/test_store_audit.py::test_memory_store_bounded_and_protects_locked PASSED [ 86%]
+tests/test_store_audit.py::test_sqlite_lockout_survives_restart PASSED   [ 89%]
+tests/test_store_audit.py::test_guard_works_with_sqlite_store PASSED     [ 92%]
+tests/test_store_audit.py::test_jsonl_audit_file_contents PASSED         [ 94%]
+tests/test_store_audit.py::test_audit_neutralises_log_injection PASSED   [ 97%]
+tests/test_store_audit.py::test_empty_store_is_not_replaced_by_default PASSED [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.6-final-0 ________________
+
+Name                            Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------------------
+src/login_guard/__init__.py         7      0      0      0   100%
+src/login_guard/audit.py           69      0      6      1    99%   104->exit
+src/login_guard/cli.py             58      1     14      2    96%   40->38, 79
+src/login_guard/config.py          30      0      8      0   100%
+src/login_guard/guard.py          177      6     56      4    96%   73-75, 144->154, 155-157, 246->262, 262->275
+src/login_guard/models.py          46      1      4      1    96%   72
+src/login_guard/simulation.py     144      0     18      0   100%
+src/login_guard/store.py           83      1     10      2    97%   41, 59->exit
+---------------------------------------------------------------------------
+TOTAL                             614      9    116     10    97%
+============================== 38 passed in 0.28s ==============================
